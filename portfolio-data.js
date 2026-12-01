@@ -5,7 +5,7 @@ window.PORTFOLIO_DATA = {
     "projects": "https://app.notion.com/p/353af8f94f11836eb47d817bf759c58a",
     "disciplines": "https://app.notion.com/p/ac4af8f94f11823ab210817de63e7818",
     "pictures": "https://app.notion.com/p/3f0af8f94f1180e8a8bed8d1bf6fd44b",
-    "retrievedAt": "2026-11-27"
+    "retrievedAt": "2026-12-01"
   },
   "disciplines": [
     {
@@ -107,7 +107,7 @@ window.PORTFOLIO_DATA = {
       "hasContent": true,
       "cover": "images/notion/project-b03af8f94f1182278da2019e7caaf258-cover.png",
       "notionEditedAt": "2026-11-27T10:37:00.000Z",
-      "notionContentHash": "e0e5e69f2248e5e25f0b29be587564ee2adefe0cca2a7b810c693113f985253d",
+      "notionContentHash": "659c8f654b09759cd074cc695963ab7b820d4a2908f76be48c124d888a23e58a",
       "show": true
     },
     {
