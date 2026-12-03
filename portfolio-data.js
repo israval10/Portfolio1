@@ -5,7 +5,7 @@ window.PORTFOLIO_DATA = {
     "projects": "https://app.notion.com/p/353af8f94f11836eb47d817bf759c58a",
     "disciplines": "https://app.notion.com/p/ac4af8f94f11823ab210817de63e7818",
     "pictures": "https://app.notion.com/p/3f0af8f94f1180e8a8bed8d1bf6fd44b",
-    "retrievedAt": "2026-12-01"
+    "retrievedAt": "2026-12-03"
   },
   "disciplines": [
     {
@@ -171,7 +171,7 @@ window.PORTFOLIO_DATA = {
       "hasContent": true,
       "cover": "images/notion/project-bfeaf8f94f118273815f81f48a820cf3-cover.png",
       "notionEditedAt": "2026-11-10T21:43:00.000Z",
-      "notionContentHash": "1647b64b36345a8715f2c41b8a15b1f4eb9d9b2395c932ae8fa1c89bec56314d",
+      "notionContentHash": "dd2e64046d5744d7bea2de0cbb8fb67c796c5da9ef14f9a1da4c1a8e5620b8e8",
       "show": true
     },
     {
@@ -300,7 +300,7 @@ window.PORTFOLIO_DATA = {
       "hasContent": true,
       "cover": "images/notion/project-3f0af8f94f1180299d3befa896c0ab86-cover.png",
       "notionEditedAt": "2026-11-10T21:43:00.000Z",
-      "notionContentHash": "5cc63aac2c4308729ef2ca4b697291c64902bd5b0ec2152acdb0d55942e87ba8",
+      "notionContentHash": "d461bbf6fab93d6a8b63ccf6f082b70a663367a51084fed74ff76dfe330957d8",
       "show": true
     },
     {
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
       "hasContent": true,
       "cover": "images/notion/project-281af8f94f11824dac08815a44d68e30-cover.png",
       "notionEditedAt": "2026-11-10T21:43:00.000Z",
-      "notionContentHash": "fc416e50605924354da45e87125bba5e4641b0af7e05c19daf1b18af945d7ffb",
+      "notionContentHash": "684200063b929bed82b858c341f2a16dc619b3381d7b98dc33b910fde534238a",
       "show": true
     },
     {
